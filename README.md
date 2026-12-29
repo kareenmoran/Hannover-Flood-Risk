@@ -16,8 +16,6 @@ A geospatial hydrology and terrain analysis mapping flood-prone corridors, eleva
 
 ## Dashboard Preview
 
-## Dashboard Preview
-
 | Flood Susceptibility Index | Elevation (m) | Distance to Waterways (m) |
 | :---: | :---: | :---: |
 | ![Flood Risk Map](outputs/maps/flood_susceptibility_index.png) | ![Elevation Map](outputs/maps/elevation.png) | ![Waterways Map](outputs/maps/distance_waterways.png) |
